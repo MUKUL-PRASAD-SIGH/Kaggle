@@ -1,14 +1,22 @@
 # Kaggle Portfolio & Research Lab
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Kaggle-Competition%20%7C%20Research-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Competition%20%7C%20Research-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" alt="Kaggle"/>   \<img src="[https://img.shields.io/badge/Python-Research%20%26%20Engineering-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Research%20%26%20Engineering-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/GitHub-Automated%20Portfolio-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Automated%20Portfolio-181717?style=for-the-badge\&logo=github)" alt="GitHub"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Kaggle-Competition%20%7C%20Research-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  <img src="https://img.shields.io/badge/Python-Research%20%26%20Engineering-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/GitHub-Automated%20Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
-\<p align="center">   \<b>Experiments. Algorithms. Optimization. Competition Research.\</b>   \<br/>   A continuously maintained collection of my Kaggle notebooks, machine learning experiments, algorithmic implementations, and computational research. \</p>
+<p align="center">
+  <b>Experiments. Algorithms. Optimization. Competition Research.</b>
+  <br />
+  A continuously maintained collection of Kaggle notebooks, machine learning experiments, algorithmic implementations, and computational research.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://www.kaggle.com/](https://www.kaggle.com/)">Kaggle\</a> •
-&#x20; \<a href="[https://github.com/MUKUL-PRASAD-SIGH](https://github.com/MUKUL-PRASAD-SIGH)">GitHub\</a> •
-&#x20; \<a href="[https://github.com/MUKUL-PRASAD-SIGH/Kaggle/actions](https://github.com/MUKUL-PRASAD-SIGH/Kaggle/actions)">Automation\</a>
-\</p>
+<p align="center">
+  <a href="https://www.kaggle.com/mukulprasad958">Kaggle Profile</a> •
+  <a href="https://github.com/MUKUL-PRASAD-SIGH">GitHub</a> •
+  <a href="https://github.com/MUKUL-PRASAD-SIGH/Kaggle/actions">GitHub Actions</a>
+</p>
 
 ---
 
@@ -18,34 +26,46 @@ Welcome to my Kaggle research and experimentation repository.
 
 I'm **Mukul Prasad**, a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at M. S. Ramaiah Institute of Technology, Bengaluru.
 
-This repository serves as a centralized archive of my work across Kaggle competitions, machine learning research, optimization challenges, computational experiments, and data science projects.
+This repository is my centralized archive of work across Kaggle competitions, machine learning research, optimization challenges, computational experiments, and data science projects.
 
-Rather than maintaining isolated notebooks, I use an automated Kaggle-to-GitHub pipeline to maintain a continuously updated, organized, and publicly accessible record of my work.
+It combines practical experimentation with an automated Kaggle-to-GitHub synchronization pipeline, making my published notebook source code organized, accessible, and version-controlled.
 
-My focus areas include:
+### Areas of Interest
 
-- Machine Learning and Deep Learning
-- Artificial Intelligence and Generative AI
-- Large Language Models and Inference Optimization
-- Reinforcement Learning and Intelligent Agents
-- Quantum Computing and Circuit Optimization
-- Computational Optimization and Algorithm Design
-- Data Science, Predictive Modeling, and Statistical Analysis
-- Kaggle competitions and experimental research
+- **Artificial Intelligence:** Generative AI, intelligent agents, and autonomous systems.
+- **Machine Learning:** Predictive modeling, ensemble methods, and statistical learning.
+- **Deep Learning:** Neural architectures, representation learning, and model optimization.
+- **Large Language Models:** Inference engines, token scheduling, batching, and KV-cache optimization.
+- **Reinforcement Learning:** Policy optimization, Q-learning, and intelligent decision-making.
+- **Quantum Computing:** Quantum circuits, compilation, and computational optimization.
+- **Algorithm Engineering:** Efficient algorithms, mathematical optimization, and experimental analysis.
+- **Data Science:** Feature engineering, exploratory analysis, and predictive analytics.
 
-## Portfolio at a Glance
+## Portfolio Overview
 
-| Category          | Description                                 |
-| ----------------- | ------------------------------------------- |
-| Kaggle Notebooks  | Public notebooks automatically synchronized |
-| Competitions      | Competition-linked research and experiments |
-| Personal Projects | Independent ML and AI experiments           |
-| Catalog           | Machine-readable notebook inventory         |
-| Automation        | Scheduled Kaggle-to-GitHub synchronization  |
+| Category | Description |
+|---|---|
+| Kaggle Notebooks | Public notebooks automatically synchronized |
+| Competitions | Competition-associated experiments and solutions |
+| Personal Research | Independent machine learning and AI experiments |
+| Notebook Catalog | Automatically generated JSON inventory |
+| Automation | Scheduled Kaggle-to-GitHub synchronization |
 
-**The portfolio is updated automatically as new public notebooks are discovered and existing notebook source changes are detected.**
+The notebook index and catalog are generated automatically after successful synchronization.
 
-## Repository Structure
+---
+
+## Kaggle Notebook Portfolio
+
+<!-- KAGGLE_PORTFOLIO_INDEX_START -->
+_No public notebooks have been synchronized yet. Run the GitHub Actions workflow to populate this section._
+<!-- KAGGLE_PORTFOLIO_INDEX_END -->
+
+> Only publicly accessible notebooks are mirrored. Private notebooks are intentionally excluded.
+
+---
+
+## Repository Architecture
 
 ```text
 Kaggle/
@@ -58,7 +78,6 @@ Kaggle/
 │   ├── competitions/
 │   │   ├── competition-name/
 │   │   │   └── notebook-name/
-│   │   │
 │   │   └── ...
 │   │
 │   └── personal/
@@ -81,124 +100,109 @@ Kaggle/
 
 ### Directory Guide
 
-| Directory                 | Purpose                                       |
-| ------------------------- | --------------------------------------------- |
+| Directory | Purpose |
+|---|---|
 | `notebooks/competitions/` | Notebooks associated with Kaggle competitions |
-| `notebooks/personal/`     | Independent notebooks and experiments         |
-| `catalog/`                | Generated notebook metadata and inventory     |
-| `scripts/`                | Synchronization logic and automated tests     |
-| `.github/workflows/`      | GitHub Actions automation                     |
-
-## Kaggle Notebook Index
-
-\<!-- KAGGLE_PORTFOLIO_INDEX_START -->
-
-## Kaggle notebook portfolio
-
-*No public notebooks have been synchronized yet. Run the workflow to populate this section.*
-
-\<!-- KAGGLE_PORTFOLIO_INDEX_END -->
+| `notebooks/personal/` | Independent experiments and research |
+| `catalog/` | Machine-readable notebook metadata |
+| `scripts/` | Synchronization logic and automated tests |
+| `.github/workflows/` | GitHub Actions automation |
 
 ---
 
 ## Automated Kaggle → GitHub Synchronization
 
-This repository uses GitHub Actions and the Kaggle API to maintain an automatically updated mirror of my public Kaggle notebook source code.
+This repository uses the Kaggle API, Python, and GitHub Actions to maintain an automatically updated mirror of my publicly accessible Kaggle notebook source code.
 
-### How It Works
+### Synchronization Pipeline
 
 ```text
-          KAGGLE ACCOUNT
-                 |
-                 v
-       Discover owned notebooks
-                 |
-                 v
-        Verify notebook visibility
-                 |
-                 v
-       Pull notebook source + metadata
-                 |
-                 v
-       Organize notebooks by category
-                 |
-          +------+------+
-          |             |
-          v             v
-     Competition     Personal
-      Notebooks      Notebooks
-          |             |
-          +------+------+
-                 |
-                 v
-       Generate JSON catalog
-                 |
-                 v
-       Update portfolio README
-                 |
-                 v
-       Commit changes to GitHub
+                KAGGLE ACCOUNT
+                      |
+                      v
+             Discover owned notebooks
+                      |
+                      v
+              Retrieve notebook source
+                      |
+                      v
+             Verify public visibility
+                      |
+                      v
+             Extract notebook metadata
+                      |
+                      v
+             Organize notebooks
+                /           \
+               v             v
+         Competitions      Personal
+          Notebooks        Research
+               \             /
+                \           /
+                      |
+                      v
+              Generate JSON Catalog
+                      |
+                      v
+              Update README Index
+                      |
+                      v
+               Git Change Detection
+                      |
+                      v
+              Commit Changes to GitHub
 ```
 
-### Synchronization Features
+### Automation Features
 
-| Feature                           | Implementation          |
-| --------------------------------- | ----------------------- |
-| Automatic notebook discovery      | Kaggle CLI              |
-| Existing notebook synchronization | Automated               |
-| New public notebook discovery     | Automated               |
-| Source-code update detection      | Git version control     |
-| Competition-based organization    | Automated               |
-| Notebook metadata extraction      | Automated               |
-| README index generation           | Automated               |
-| JSON inventory generation         | Automated               |
-| Private notebook protection       | Visibility verification |
-| Saved execution-output removal    | Automated               |
-| Change detection                  | Git                     |
-| Repository updates                | GitHub Actions          |
+| Feature | Implementation |
+|---|---|
+| Notebook discovery | Kaggle CLI |
+| Existing notebook synchronization | Automated |
+| New owned notebook discovery | Scheduled polling |
+| Public visibility verification | Kaggle notebook metadata |
+| Competition-based organization | Metadata-driven |
+| Notebook source retrieval | Kaggle CLI |
+| Notebook metadata extraction | JSON |
+| Execution output removal | Automated |
+| README index generation | Automated |
+| JSON catalog generation | Automated |
+| Change detection | Git |
+| Automatic commits | GitHub Actions |
 
 ### Synchronization Schedule
 
-The workflow runs every six hours using GitHub Actions.
+The workflow runs every six hours and can also be triggered manually.
 
-It can also be triggered manually whenever needed.
+- **Frequency:** Every 6 hours.
+- **Trigger:** GitHub Actions scheduled workflow.
+- **Manual execution:** Available through the Actions tab.
+- **Updates:** New eligible notebooks and changed notebook source are synchronized on the next successful run.
 
-**Scheduled workflow:** `.github/workflows/sync-kaggle.yml`
+[View GitHub Actions Workflow](https://github.com/MUKUL-PRASAD-SIGH/Kaggle/actions/workflows/sync-kaggle.yml)
 
-[View synchronization workflow](https://github.com/MUKUL-PRASAD-SIGH/Kaggle/actions/workflows/sync-kaggle.yml)
+[View Workflow Execution History](https://github.com/MUKUL-PRASAD-SIGH/Kaggle/actions)
 
-### Security and Publishing
-
-This repository is public, so synchronization follows a conservative publishing policy:
-
-- Only notebooks explicitly verified as public are mirrored.
-- Private notebooks are excluded.
-- Notebook metadata must be available and valid.
-- Saved cell outputs are stripped from Jupyter notebooks before publishing.
-- API credentials are stored in GitHub Actions Secrets.
-- Dataset files and model weights are not downloaded.
-- Incomplete discovery or failed notebook retrieval aborts synchronization before stale-file cleanup.
-
-Public source code should still be reviewed for credentials, personal information, and third-party licensing restrictions.
-
-See [SECURITY.md](SECURITY.md).
+> Synchronization is periodic rather than instantaneous. GitHub Actions scheduled executions may occasionally be delayed.
 
 ---
 
 ## Technology Stack
 
-| Technology        | Usage                                   |
-| ----------------- | --------------------------------------- |
-| Python            | Notebook development and automation     |
-| Kaggle API / CLI  | Notebook discovery and retrieval        |
-| Jupyter Notebooks | Experimentation and research            |
-| Machine Learning  | Predictive modeling and experimentation |
-| Deep Learning     | Neural network research                 |
-| Git               | Version control                         |
-| GitHub Actions    | Continuous synchronization              |
-| JSON              | Structured notebook metadata            |
+| Technology | Purpose |
+|---|---|
+| Python | Notebook development and synchronization |
+| Kaggle API / CLI | Notebook discovery and retrieval |
+| Jupyter Notebook | Interactive experimentation |
+| Machine Learning | Predictive modeling and experiments |
+| Deep Learning | Neural network research |
+| Git | Version control |
+| GitHub Actions | Continuous synchronization |
+| JSON | Structured metadata and catalog |
 
-## Running the Synchronization Locally
+---
+
+## Running Locally
 
 Clone the repository:
 
@@ -213,7 +217,7 @@ Create a virtual environment:
 python -m venv .venv
 ```
 
-Activate it on Windows:
+Activate it on Windows PowerShell:
 
 ```powershell
 .venv\Scripts\Activate.ps1
@@ -225,52 +229,77 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Configure Kaggle authentication using a supported Kaggle API token or credentials file.
+### Configure Kaggle Authentication
 
-Run the offline tests:
+The automation uses the modern Kaggle API token through the `KAGGLE_API_TOKEN` environment variable.
+
+Configure the token securely in your local environment. Never commit API credentials to this repository.
+
+### Run Tests
 
 ```bash
 python -m unittest discover -s scripts -p "test_*.py"
 ```
 
-Run synchronization:
+### Run Synchronization
 
 ```bash
 python scripts/sync_kaggle.py
 ```
 
-## Goals
+---
 
-This portfolio is intended to be more than an archive.
+## Security & Publishing Policy
 
-My long-term goals are to:
+Since this is a public repository, synchronization follows a conservative publishing policy:
 
-- Explore challenging machine learning and AI problems.
+- Only notebooks verified as public are eligible for synchronization.
+- Private notebooks are excluded.
+- Notebook metadata must be available and valid.
+- Saved Jupyter code-cell outputs are removed before publishing.
+- API credentials are stored in GitHub Actions Secrets.
+- Dataset files and model weights are not downloaded.
+- Failed retrievals and incomplete notebook discovery abort synchronization before stale-folder cleanup.
+- Previously synchronized notebook folders are managed through `.sync-state.json`.
+
+Public notebook source code should still be reviewed for embedded API keys, sensitive information, and third-party licensing restrictions.
+
+See [SECURITY.md](SECURITY.md).
+
+---
+
+## Long-Term Goals
+
+This portfolio is intended to evolve beyond a static collection of notebooks.
+
+My objectives are to:
+
+- Explore challenging machine learning and artificial intelligence problems.
 - Develop competitive solutions for research and coding competitions.
-- Experiment with novel model architectures and optimization strategies.
-- Study reproducible computational approaches.
-- Improve the efficiency of machine learning systems.
-- Maintain an accessible and verifiable record of my technical work.
+- Experiment with novel architectures and optimization techniques.
+- Investigate efficient computational and algorithmic approaches.
+- Improve the performance and reliability of machine learning systems.
+- Maintain reproducible experiments and well-documented research.
+- Build a comprehensive, accessible record of technical progress.
 
 ---
 
 ## Connect
 
-\<p align="center">
-&#x20; \<b>Mukul Prasad\</b>
-&#x20; \<br/>
-&#x20; Computer Science & Engineering — AI & ML
-&#x20; \<br/>
-&#x20; M. S. Ramaiah Institute of Technology, Bengaluru
-\</p>
+<p align="center">
+  <b>Mukul Prasad</b>
+  <br />
+  Computer Science & Engineering — Artificial Intelligence & Machine Learning
+  <br />
+  M. S. Ramaiah Institute of Technology, Bengaluru
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/MUKUL-PRASAD-SIGH](https://github.com/MUKUL-PRASAD-SIGH)">GitHub\</a> •
-&#x20; \<a href="[https://github.com/MUKUL-PRASAD-SIGH/Kaggle](https://github.com/MUKUL-PRASAD-SIGH/Kaggle)">Kaggle Portfolio Repository\</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/MUKUL-PRASAD-SIGH">GitHub Profile</a> •
+  <a href="https://www.kaggle.com/mukulprasad958">Kaggle Profile</a> •
+  <a href="https://github.com/MUKUL-PRASAD-SIGH/Kaggle">Research Repository</a>
+</p>
 
----
-
-\<p align="center">
-&#x20; \<i>Research. Experiment. Optimize. Repeat.\</i>
-\</p>
+<p align="center">
+  <i>Research. Experiment. Optimize. Repeat.</i>
+</p>
