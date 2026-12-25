@@ -1,0 +1,13 @@
+# Credentials and local environment
+kaggle.json
+.kaggle/
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.sync-tmp/
+*.log
+.DS_Store
+Thumbs.db
