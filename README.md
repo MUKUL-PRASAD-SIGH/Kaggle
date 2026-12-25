@@ -58,7 +58,12 @@ The notebook index and catalog are generated automatically after successful sync
 ## Kaggle Notebook Portfolio
 
 <!-- KAGGLE_PORTFOLIO_INDEX_START -->
-_No public notebooks have been synchronized yet. Run the GitHub Actions workflow to populate this section._
+**Last synchronized:** 2026-12-25 18:43:38 UTC  
+**Public notebooks mirrored:** 1
+
+### Competition: `rogii-wellbore-geology-prediction`
+
+- [rogii-w15-dual-nompkg](https://www.kaggle.com/code/mukulprasad958/rogii-w15-dual-nompkg) — `notebooks/competitions/rogii-wellbore-geology-prediction/rogii-w15-dual-nompkg` · python
 <!-- KAGGLE_PORTFOLIO_INDEX_END -->
 
 > Only publicly accessible notebooks are mirrored. Private notebooks are intentionally excluded.
