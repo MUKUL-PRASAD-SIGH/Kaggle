@@ -58,5 +58,10 @@ SECURITY.md                        # Publishing and credential guidance
 ---
 
 <!-- KAGGLE_PORTFOLIO_INDEX_START -->
-_No public notebooks were synchronized._
+**Last synchronized:** 2026-12-25 10:22:42 UTC  
+**Public notebooks mirrored:** 1
+
+### Competition: `rogii-wellbore-geology-prediction`
+
+- [rogii-w15-dual-nompkg](https://www.kaggle.com/code/mukulprasad958/rogii-w15-dual-nompkg) — `notebooks/competitions/rogii-wellbore-geology-prediction/rogii-w15-dual-nompkg` · python
 <!-- KAGGLE_PORTFOLIO_INDEX_END -->

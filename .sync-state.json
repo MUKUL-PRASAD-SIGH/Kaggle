@@ -1,4 +1,6 @@
 {
-  "managed_paths": [],
-  "last_sync_utc": "2026-12-25 10:17:39"
+  "managed_paths": [
+    "notebooks/competitions/rogii-wellbore-geology-prediction/rogii-w15-dual-nompkg"
+  ],
+  "last_sync_utc": "2026-12-25 10:22:42"
 }

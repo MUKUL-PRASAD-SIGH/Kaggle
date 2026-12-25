@@ -1,5 +1,29 @@
 {
-  "generated_at_utc": "2026-12-25 10:17:39",
-  "count": 0,
-  "notebooks": []
+  "generated_at_utc": "2026-12-25 10:22:42",
+  "count": 1,
+  "notebooks": [
+    {
+      "ref": "mukulprasad958/rogii-w15-dual-nompkg",
+      "owner": "mukulprasad958",
+      "slug": "rogii-w15-dual-nompkg",
+      "title": "rogii-w15-dual-nompkg",
+      "language": "python",
+      "competition_slugs": [
+        "rogii-wellbore-geology-prediction"
+      ],
+      "dataset_sources": [
+        "fleongg/rogii-claude-models-pub",
+        "needless090/rogii-tabicl-mirror",
+        "nina2025/rogii-03",
+        "phongnguyn23021656/koolbox-offline",
+        "pilkwang/rogii-model-package",
+        "ravaghi/wellbore-geology-prediction-artifacts",
+        "thbdh5765/rogii-v10-fresh-artifacts"
+      ],
+      "model_sources": [],
+      "path": "notebooks/competitions/rogii-wellbore-geology-prediction/rogii-w15-dual-nompkg",
+      "url": "https://www.kaggle.com/code/mukulprasad958/rogii-w15-dual-nompkg",
+      "visibility": "public"
+    }
+  ]
 }
