@@ -58,7 +58,5 @@ SECURITY.md                        # Publishing and credential guidance
 ---
 
 <!-- KAGGLE_PORTFOLIO_INDEX_START -->
-## Kaggle notebook portfolio
-
-_No public notebooks have been synchronized yet. Run the workflow to populate this section._
+_No public notebooks were synchronized._
 <!-- KAGGLE_PORTFOLIO_INDEX_END -->
