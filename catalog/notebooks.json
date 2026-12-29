@@ -1,7 +1,22 @@
 {
-  "generated_at_utc": "2026-12-29 07:06:36",
-  "count": 1,
+  "generated_at_utc": "2026-12-29 19:57:50",
+  "count": 2,
   "notebooks": [
+    {
+      "ref": "mukulprasad958/vqcc-verified-submit",
+      "owner": "mukulprasad958",
+      "slug": "vqcc-verified-submit",
+      "title": "VQCC verified submit",
+      "language": "python",
+      "competition_slugs": [
+        "google-verifiable-quantum-circuit-compilation"
+      ],
+      "dataset_sources": [],
+      "model_sources": [],
+      "path": "notebooks/competitions/google-verifiable-quantum-circuit-compilation/vqcc-verified-submit",
+      "url": "https://www.kaggle.com/code/mukulprasad958/vqcc-verified-submit",
+      "visibility": "public"
+    },
     {
       "ref": "mukulprasad958/rogii-w15-dual-nompkg",
       "owner": "mukulprasad958",

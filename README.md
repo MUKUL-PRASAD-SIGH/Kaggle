@@ -58,8 +58,12 @@ The notebook index and catalog are generated automatically after successful sync
 ## Kaggle Notebook Portfolio
 
 <!-- KAGGLE_PORTFOLIO_INDEX_START -->
-**Last synchronized:** 2026-12-29 07:06:36 UTC  
-**Public notebooks mirrored:** 1
+**Last synchronized:** 2026-12-29 19:57:50 UTC  
+**Public notebooks mirrored:** 2
+
+### Competition: `google-verifiable-quantum-circuit-compilation`
+
+- [VQCC verified submit](https://www.kaggle.com/code/mukulprasad958/vqcc-verified-submit) — `notebooks/competitions/google-verifiable-quantum-circuit-compilation/vqcc-verified-submit` · python
 
 ### Competition: `rogii-wellbore-geology-prediction`
 
