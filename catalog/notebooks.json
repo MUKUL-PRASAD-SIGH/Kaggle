@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31 06:21:10",
-  "count": 2,
+  "generated_at_utc": "2026-12-31 19:50:51",
+  "count": 3,
   "notebooks": [
     {
       "ref": "mukulprasad958/vqcc-verified-submit",
@@ -15,6 +15,21 @@
       "model_sources": [],
       "path": "notebooks/competitions/google-verifiable-quantum-circuit-compilation/vqcc-verified-submit",
       "url": "https://www.kaggle.com/code/mukulprasad958/vqcc-verified-submit",
+      "visibility": "public"
+    },
+    {
+      "ref": "mukulprasad958/notebookae7d9491d3",
+      "owner": "mukulprasad958",
+      "slug": "notebookae7d9491d3",
+      "title": "notebookae7d9491d3",
+      "language": "python",
+      "competition_slugs": [
+        "novartis-breastcancer"
+      ],
+      "dataset_sources": [],
+      "model_sources": [],
+      "path": "notebooks/competitions/novartis-breastcancer/notebookae7d9491d3",
+      "url": "https://www.kaggle.com/code/mukulprasad958/notebookae7d9491d3",
       "visibility": "public"
     },
     {
